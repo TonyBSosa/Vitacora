@@ -1,0 +1,41 @@
+# Private preparation evidence and machine-specific settings
+/.private/
+/.codex-diagnostics/
+/.codex/
+/.aws/
+/.secrets/
+.env
+.env.*
+!.env.example
+!.env.*.example
+/amplify.local.json
+
+# Installed dependencies, builds and local caches
+node_modules/
+.next/
+.amplify/
+out/
+dist/
+.cache/
+*.tsbuildinfo
+
+# Logs, database exports, backups and test artifacts
+*.log
+*.dump
+*.sql.gz
+*.backup
+/logs/
+/dumps/
+/backups/
+/coverage/
+/playwright-report/
+/test-results/
+/test-artifacts/
+*.har
+*.cookies
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Keep application configuration, migrations, lockfiles and synthetic fixtures tracked.
